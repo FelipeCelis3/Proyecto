@@ -1,0 +1,12 @@
+{
+    "name": "lexgo/radicacion-formulario",
+    "description": "Formulario público de radicación del Centro de Conciliación Lexgo",
+    "type": "project",
+    "require": {
+        "php": ">=8.1",
+        "phpmailer/phpmailer": "^6.9"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}

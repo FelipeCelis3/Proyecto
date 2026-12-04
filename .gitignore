@@ -1,0 +1,21 @@
+# Dependencias
+/vendor/
+
+# Configuración local con secretos SMTP y HMAC
+/app/config/config.local.php
+
+# Datos privados de las radicaciones
+/storage/radicaciones/*
+/storage/idempotencia/*
+/storage/limite-envios/*
+/storage/logs/*
+/storage/correos-prueba/*
+!/storage/radicaciones/.gitkeep
+!/storage/idempotencia/.gitkeep
+!/storage/limite-envios/.gitkeep
+!/storage/logs/.gitkeep
+!/storage/correos-prueba/.gitkeep
+
+# Temporales
+*.tmp
+*.log

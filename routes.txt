@@ -1,0 +1,43 @@
+﻿
+  GET|HEAD  / .................................................................... login ÔÇ║ Auth\LoginController@create
+  POST      api/radicaciones/recepcion .......... api.radicaciones.recepcion ÔÇ║ Api\RecepcionRadicacionController@store
+  GET|HEAD  cambiar-password ............................... password.cambio.form ÔÇ║ Auth\CambioPasswordController@edit
+  POST      cambiar-password ....................... password.cambio.actualizar ÔÇ║ Auth\CambioPasswordController@update
+  GET|HEAD  festivos .............................................. festivos.index ÔÇ║ Festivos\FestivosController@index
+  GET|HEAD  festivos/generar ...................... festivos.previsualizar ÔÇ║ Festivos\FestivosController@previsualizar
+  POST      festivos/generar .................................. festivos.guardar ÔÇ║ Festivos\FestivosController@guardar
+  GET|HEAD  firmas ...................................................... firmas.index ÔÇ║ Firmas\FirmasController@index
+  POST      firmas ...................................................... firmas.store ÔÇ║ Firmas\FirmasController@store
+  GET|HEAD  firmas/crear .............................................. firmas.create ÔÇ║ Firmas\FirmasController@create
+  PUT       firmas/{firma} ............................................ firmas.update ÔÇ║ Firmas\FirmasController@update
+  POST      firmas/{firma}/desactivar ......................... firmas.desactivar ÔÇ║ Firmas\FirmasController@desactivar
+  GET|HEAD  firmas/{firma}/editar ......................................... firmas.edit ÔÇ║ Firmas\FirmasController@edit
+  GET|HEAD  gestion/radicaciones gestion_radicaciones.index ÔÇ║ GestionRadicaciones\GestionRadicacionesController@index
+  GET|HEAD  gestion/radicaciones/{radicacion} gestion_radicaciones.show ÔÇ║ GestionRadicaciones\GestionRadicacionesContÔÇª
+  PUT       gestion/radicaciones/{radicacion} gestion_radicaciones.update ÔÇ║ GestionRadicaciones\GestionRadicacionesCoÔÇª
+  GET|HEAD  gestion/radicaciones/{radicacion}/archivos/{archivo} gestion_radicaciones.archivos.descargar ÔÇ║ RadicacionÔÇª
+  POST      gestion/radicaciones/{radicacion}/movimientos gestion_radicaciones.movimientos ÔÇ║ GestionRadicaciones\GestÔÇª
+  GET|HEAD  historial_accesos ............ historial_accesos.index ÔÇ║ HistorialAccesos\HistorialAccesosController@index
+  GET|HEAD  inicio ................................................................... inicio ÔÇ║ InicioController@index
+  POST      login ........................................................... login.store ÔÇ║ Auth\LoginController@store
+  POST      logout ............................................................. logout ÔÇ║ Auth\LoginController@destroy
+  GET|HEAD  olvide-password ............................... password.request ÔÇ║ Auth\RecuperarPasswordController@create
+  POST      olvide-password .................................. password.email ÔÇ║ Auth\RecuperarPasswordController@store
+  GET|HEAD  radicaciones ......................... radicaciones.index ÔÇ║ Radicaciones\RadicacionUsuarioController@index
+  GET|HEAD  radicaciones/{radicacion} .............. radicaciones.show ÔÇ║ Radicaciones\RadicacionUsuarioController@show
+  GET|HEAD  radicaciones/{radicacion}/archivos/{archivo} radicaciones.archivos.descargar ÔÇ║ Radicaciones\ArchivoRadicaÔÇª
+  POST      restablecer-password .......................... password.update ÔÇ║ Auth\RestablecerPasswordController@store
+  GET|HEAD  restablecer-password/{token} .................. password.reset ÔÇ║ Auth\RestablecerPasswordController@create
+  GET|HEAD  storage/{path} storage.local ÔÇ║ vendor/laravel/framework/src/Illuminate/Filesystem/FilesystemServiceProvidÔÇª
+  PUT       storage/{path} storage.local.upload ÔÇ║ vendor/laravel/framework/src/Illuminate/Filesystem/FilesystemServicÔÇª
+  GET|HEAD  up ........... vendor/laravel/framework/src/Illuminate/Foundation/Configuration/ApplicationBuilder.php:219
+  GET|HEAD  usuarios .............................................. usuarios.index ÔÇ║ Usuarios\UsuariosController@index
+  POST      usuarios .............................................. usuarios.store ÔÇ║ Usuarios\UsuariosController@store
+  GET|HEAD  usuarios/crear ...................................... usuarios.create ÔÇ║ Usuarios\UsuariosController@create
+  GET|HEAD  usuarios/{usuario} ...................................... usuarios.show ÔÇ║ Usuarios\UsuariosController@show
+  PUT       usuarios/{usuario} .................................. usuarios.update ÔÇ║ Usuarios\UsuariosController@update
+  PUT       usuarios/{usuario}/permisos ..................... usuarios.permisos ÔÇ║ Usuarios\UsuariosController@permisos
+  POST      usuarios/{usuario}/restablecer-contrasena usuarios.restablecer-contrasena ÔÇ║ Usuarios\UsuariosController@rÔÇª
+
+                                                                                                   Showing [39] routes
+
